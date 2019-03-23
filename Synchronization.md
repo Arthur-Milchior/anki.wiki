@@ -1,0 +1,1 @@
+In this page, I'll describe the synchronization process of Anki.
